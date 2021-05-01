@@ -1,8 +1,8 @@
 ![s](https://github.com/MatheusPedrero/Proj1IA/blob/main/esqueleto-jogo-agentes-ia-master/Grafo/Grafo.png)
 
-#Ações
-A - Jogador começa em A e só pode ser locomover para cima até chegar em B
-B - Jogador pode ir para cima até chegar em C, que não tem saída ou ir para a direita ate chegar em D
+##Ações
+>A - Jogador começa em A e só pode ser locomover para cima até chegar em B
+>B - Jogador pode ir para cima até chegar em C, que não tem saída ou ir para a direita ate chegar em D
 C- Caminho sem saída
 D - Jogador pode ir para cima até chegar em E, que não tem saída ou ir para a esquerda até chegar em F
 E - Sem saída
