@@ -1,1 +1,1 @@
-![](Grafo/grafo.png)
+![](Grafo/Grafo.png)
